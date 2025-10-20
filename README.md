@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Miguel
 
-Welcome to my GitHub profile! I'm a passionate and curious **sophomore BSIT student** at the University of Caloocan City, where I dedicate myself to mastering the ever-evolving field of **Information Technology**. With over **3.5 years of coding experience** and continuous learning, I aim to create impactful projects and hone my skills across various IT domains.
+Welcome to my GitHub profile! I'm a passionate and curious **junior BSIT student** at the University of Caloocan City, where I dedicate myself to mastering the ever-evolving field of **Information Technology**. With over **3.5 years of coding experience** and continuous learning, I aim to create impactful projects and hone my skills across various IT domains.
 
 ---
 
