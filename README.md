@@ -1,78 +1,52 @@
-# Hi there! 👋 I'm Miguel
+<h1 align="center">Miguel Harvey N. Velasco</h1>
+<p align="center"><strong>Backend &amp; Software Engineer · Systems &amp; Infrastructure</strong></p>
+<p align="center">Metro Manila, Philippines</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/miguel-harvey-velasco-07995b251/">LinkedIn</a> ·
+  <a href="mailto:miguel.velasco.dev@gmail.com">Email</a> ·
+  <a href="https://github.com/CodeExplorer430?tab=repositories">Repositories</a>
+</p>
 
-Welcome to my GitHub profile! I'm a passionate and curious **junior BSIT student** at the University of Caloocan City, where I dedicate myself to mastering the ever-evolving field of **Information Technology**. With over **3.5 years of coding experience** and continuous learning, I aim to create impactful projects and hone my skills across various IT domains.
+## About
 
----
+I'm a backend-focused software engineer and IT practitioner working across application development, databases, infrastructure, and security. I build software around real business requirements, with an emphasis on maintainable architecture, secure interfaces, reliable data workflows, and operational readiness.
 
-## 🚀 About Me
+- **Junior Backend Engineer** at C8nnect IT Solutions
+- **Freelance Software Engineer & IT Consultant** — business applications, backend services, and technical solutions
+- **Co-founder & CTO** at React Web Hosting — infrastructure and technical operations
+- **Senior BS Information Technology student** at the University of Caloocan City
 
-- 💻 **Software Development & Cybersecurity Enthusiast**: I enjoy building software solutions and exploring the intricate world of cybersecurity.
-- 🔧 **Freelance Technician**: I started as a computer technician, repairing and upgrading devices, before transitioning into software development.
-- 🎯 **Intermediate IT Skills**: My journey has allowed me to grow in multiple domains, including:
-  - Programming and Development
-  - Networking and System Administration
-  - Cybersecurity
-  - Database Management
-  - UI/UX Design
-  - IT Support
+## Engineering focus
 
----
+| Domain | Technologies and practices |
+| :--- | :--- |
+| Backend | TypeScript, Node.js, NestJS, C#, ASP.NET Core, PHP, Laravel, Python, FastAPI, Java, Spring Boot |
+| Data | PostgreSQL, MySQL, SQL Server, MongoDB, Redis-compatible systems; data modeling and migrations |
+| Infrastructure | Linux, Windows Server, Docker, GitHub Actions, Nginx, Cloudflare, virtualization |
+| Security & reliability | Authentication, authorization, application security, system hardening, testing, logging and observability |
+| Application development | React, Next.js, Vue, Flutter, REST APIs and integration |
 
-## 🔥 Skills & Tools
+## Selected public projects
 
-### **Programming Languages:**
-- **Proficient**: C#, VB.NET, Java, Python, JavaScript
-- **Familiar**: C++, PHP, HTML, CSS
+| Project | Overview |
+| :--- | :--- |
+| [Eduno LMS](https://github.com/CodeExplorer430/eduno) | Academic learning management system with domain-organized Laravel architecture, role-based workflows and automated quality checks. |
+| [Quantix](https://github.com/CodeExplorer430/quantix) | Interactive CPU scheduling simulator with a shared simulation engine, algorithm comparisons and performance metrics. |
+| [Windows Maintenance Framework](https://github.com/CodeExplorer430/windows-maintenance-script) | Modular PowerShell automation for Windows maintenance, diagnostics, logging and scheduled operations. |
+| [SALIGAN](https://github.com/CodeExplorer430/saligan) | Early-stage, self-hosted internship records platform with an offline-first design and a NestJS/PostgreSQL foundation. |
 
-### **Frameworks & Technologies:**
-- .NET (WinForms, ASP.NET Core), Express.js, Node.js
-- MetroFramework, MaterialSkin for UI/UX
+My professional and freelance work also includes business management software, institutional systems, reporting and analytics, and backend integrations. Some source repositories are private to respect client confidentiality and intellectual property.
 
-### **Databases:**
-- MySQL, Microsoft SQL Server, MongoDB
+## How I approach engineering
 
-### **Cybersecurity:**
-- System hardening, basic penetration testing, ethical hacking tools (Kali Linux, Metasploit)
+- Design around clear requirements, data integrity, security boundaries and maintainability.
+- Use automated tests, code review, version control and reproducible environments to improve delivery quality.
+- Document architectural decisions, operational assumptions and known limitations.
+- Use AI-assisted development with human review, testing and accountability for engineering decisions.
 
-### **Tools & IDEs:**
-- Visual Studio, IntelliJ IDEA, VS Code, XAMPP, Docker, Git/GitHub
+## Beyond the code
 
----
+- Champion — ITECHVITITY 2025 C# Programming Competition
+- Continuing to deepen my knowledge of distributed systems, secure software engineering, cloud infrastructure and production operations.
 
-## 🛠️ Current Projects
-
-- 🌟 **Encryptify**: A multi-algorithm file encryption and decryption tool in Java.
-- 🚗 **Parking System**: Developing a web-based system with offline capabilities using Express.js and MySQL.
-- 📅 **TODO App**: A desktop application in VB.NET with a Microsoft Access database.
-
----
-
-## 📖 What I’m Learning
-
-- 📂 Advanced database design & optimization
-- 🛡️ Deepening my understanding of cybersecurity (tools & techniques)
-- 🌐 Modern web development (React, REST APIs, and more)
-- 🖥️ Systems administration on **Linux (Ubuntu Server, CentOS, Windows Server)**
-
----
-
-## 🎯 Future Goals
-
-- Develop **open-source tools** that make IT solutions accessible to everyone.
-- Participate in **IT competitions** like programming and cybersecurity challenges.
-- Explore emerging tech trends such as **IoT** and **AI/ML**.
-
----
-
-## 🌍 Let’s Connect
-
-- **LinkedIn**: [My LinkedIn](https://www.linkedin.com/in/miguel-harvey-velasco-07995b251)  
-- **Portfolio Website**: [Coming Soon!](#)  
-- **Email**: [miguel.velasco.dev@gmail.com](mailto:miguel.velasco.dev@gmail.com)
-
-### Fun Fact:
-When I’m not coding or troubleshooting, you’ll find me gaming or brainstorming new business ideas with friends. Let’s build something great together!
-
----
-
-⭐ **Thank you for visiting! Feel free to explore my repositories, collaborate on projects, or just say hi! 😊**
+I'm interested in backend and software engineering opportunities, infrastructure-focused work, and collaborations on practical software systems. Reach me through [LinkedIn](https://www.linkedin.com/in/miguel-harvey-velasco-07995b251/) or [email](mailto:miguel.velasco.dev@gmail.com).
